@@ -1,0 +1,5 @@
+# Detection engine + tests need nothing (pure stdlib).
+# Live capture:
+playwright>=1.40
+# Web UI (mission control):
+flask>=3.0

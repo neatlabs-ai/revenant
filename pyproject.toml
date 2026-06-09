@@ -1,0 +1,43 @@
+[project]
+name = "revenant-auditor"
+version = "0.1.0"
+description = "Favicon supercookie & persistent-tracking auditor"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Randy Bator", email = "hello@neatlabs.ai" }]
+keywords = ["privacy", "tracking", "supercookie", "favicon", "osint",
+            "security", "fingerprinting", "browser"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Internet :: WWW/HTTP :: Browsers",
+]
+dependencies = ["playwright>=1.40"]
+
+[project.optional-dependencies]
+web = ["flask>=3.0"]
+dev = ["flask>=3.0", "pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/<you>/revenant"
+Repository = "https://github.com/<you>/revenant"
+Issues = "https://github.com/<you>/revenant/issues"
+
+[project.scripts]
+revenant = "revenant.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["revenant*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
