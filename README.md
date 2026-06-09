@@ -179,7 +179,7 @@ privacy auditor — false-positive / false-negative reports.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). © 2026 Randy Bator / Security 360, LLC (NEATLABS™).
+MIT — see [`LICENSE`](LICENSE). © 2026 Randy B. / Security 360, LLC (NEATLABS™).
 
 ---
 *Built for defensive privacy assessment. Use only against systems you are
